@@ -1,0 +1,12 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install mujoco==3.13.0 numpy==2.5.5 opencv-python-headless==5.1.0.95 pandas==3.1.2 matplotlib==3.11.2 pytest
+      - run: python -m pytest tests -q
