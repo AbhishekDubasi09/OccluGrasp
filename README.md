@@ -65,7 +65,7 @@ What it shows:
 
 ```
 python -m venv .venv
-.venv/Scripts/pip install mujoco opencv-python numpy pandas matplotlib
+.venv/Scripts/pip install -r requirements.txt
 .venv/Scripts/python bench.py          # writes results.csv, summary.csv, plot.png
 .venv/Scripts/python demo.py 0 2 5     # live view and demo.mp4
 ```
