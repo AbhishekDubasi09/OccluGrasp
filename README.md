@@ -68,6 +68,8 @@ python -m venv .venv
 .venv/Scripts/pip install -r requirements.txt
 .venv/Scripts/python bench.py          # writes results.csv, summary.csv, plot.png
 .venv/Scripts/python demo.py 0 2 5     # live view and demo.mp4
+.venv/Scripts/pip install pytest
+.venv/Scripts/python -m pytest tests   # finder and scene checks, no rendering
 ```
 
 ## Files

@@ -39,7 +39,6 @@ def run_level(level, writer):
     cam = mujoco.MjvCamera()
     cam.lookat[:] = [0, 0, 0.03]
     cam.distance, cam.elevation, cam.azimuth = 0.75, -40, 90
-    gid = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_GEOM, "target")
     result = None
 
     with mujoco.viewer.launch_passive(model, data) as viewer:
